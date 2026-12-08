@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Faro Studio · Páginas web para negocios en Perú</title>
+<meta name="description" content="Faro Studio diseña páginas web a medida para negocios en Perú: rápidas, bonitas en el celular y conectadas a tu WhatsApp para que vendas más. Cotiza gratis.">
+<meta name="theme-color" content="#0F0E0C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Faro Studio · Páginas web que iluminan tu negocio">
+<meta property="og:description" content="Webs a medida para cafeterías, gimnasios, hospedajes y todo negocio peruano que quiera vender más por internet.">
+<meta property="og:locale" content="es_PE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F0E0C'/%3E%3Cpath d='M32 20 62 8v28z' fill='%23FFA62B' opacity='.55'/%3E%3Cpath d='M26 58l3-34h6l3 34z' fill='%23F7F1E6'/%3E%3Cpath d='M27.3 44h9.4l.6 7H26.7z' fill='%23FF7A1A'/%3E%3Crect x='27' y='15' width='10' height='9' rx='2' fill='%23FFA62B'/%3E%3Cpath d='M25 15q7-9 14 0z' fill='%23F7F1E6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+  document.documentElement.classList.add('js');
+  /* Si una captura (img/...webp) todavía no existe, se reemplaza por un iframe escalado del sitio real */
+  window.faroFallback = function (img) {
+    if (!img || img.dataset.failed) return;
+    img.dataset.failed = '1';
+    var screen = img.closest('.screen');
+    if (!screen || !screen.dataset.url) return;
+    var desktop = screen.dataset.kind === 'desktop';
+    var w = desktop ? 1440 : 390;
+    var f = document.createElement('iframe');
+    f.src = screen.dataset.url;
+    f.loading = 'lazy';
+    f.tabIndex = -1;
+    f.title = 'Vista previa de ' + (screen.dataset.title || 'sitio');
+    f.setAttribute('aria-hidden', 'true');
+    f.setAttribute('scrolling', 'no');
+    f.className = 'shot-frame';
+    screen.classList.add('is-live');
+    img.replaceWith(f);
+    var fit = function () {
+      var s = screen.clientWidth / w || 0.25;
+      f.width = w;
+      f.height = Math.round(screen.clientHeight / s) || (desktop ? 900 : 844);
+      f.style.transform = 'scale(' + s + ')';
+    };
+    fit();
+    if ('ResizeObserver' in window) new ResizeObserver(fit).observe(screen);
+  };
+</script>
+<style>
+:root{
+  --bg:#0F0E0C;
+  --amb:#FFA62B;
+  --amb2:#FF7A1A;
+  --crema:#F7F1E6;
+  --card:#151310;
+  --card2:#1B1814;
+  --line:rgba(247,241,230,.09);
+  --line2:rgba(247,241,230,.16);
+  --muted:rgba(247,241,230,.7);
+  --soft:rgba(247,241,230,.5);
+  --r:28px;
+  --max:1280px;
+  --pad:clamp(16px,4vw,40px);
+  --ease:cubic-bezier(.22,.8,.24,1);
+  --mega:clamp(3.4rem,17.4vw,17rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+html.lb-open{overflow:hidden}
+body{
+  margin:0;background:var(--bg);color:var(--crema);
+  font-family:"Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:clamp(1rem,.96rem + .2vw,1.0625rem);line-height:1.55;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+body::before{ /* grano sutil */
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+img,svg,iframe{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+::selection{background:var(--amb);color:var(--bg)}
+:focus-visible{outline:2px solid var(--amb);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:fixed;left:16px;top:-60px;z-index:200;background:var(--amb);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:700;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+.wrap{width:min(100% - 2*var(--pad),var(--max));margin-inline:auto}
+section{position:relative;padding-block:clamp(64px,9vw,128px)}
+
+/* ---------- Tipografía y utilidades ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55em;padding:.45em .95em;border-radius:999px;
+  border:1px solid var(--line2);background:rgba(247,241,230,.04);
+  font-size:.8rem;font-weight:600;letter-spacing:.04em;color:var(--muted)
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--amb);box-shadow:0 0 10px 2px rgba(255,166,43,.7)}
+.h2{font-size:clamp(2.1rem,1.2rem + 4.4vw,4.6rem);line-height:.98;letter-spacing:-.05em;font-weight:700;margin-top:18px;text-wrap:balance}
+.h2 em,.accent{font-style:normal;background:linear-gradient(100deg,var(--amb) 10%,var(--amb2) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(1.02rem,.95rem + .35vw,1.2rem);max-width:56ch;margin-top:18px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px;margin-bottom:clamp(32px,5vw,60px)}
+.sec-head .lead{max-width:44ch}
+.card{
+  position:relative;border-radius:var(--r);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(247,241,230,.04),rgba(247,241,230,.012) 40%),var(--card);
+}
+.btn{
+  --h:52px;display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:var(--h);padding:0 1.4em;
+  border-radius:999px;font-weight:700;text-decoration:none;letter-spacing:-.01em;border:1px solid transparent;cursor:pointer;
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s;white-space:nowrap
+}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.btn-primary{color:#1a0d02;background:linear-gradient(180deg,#FFBE5C,var(--amb) 45%,var(--amb2));box-shadow:0 10px 30px -8px rgba(255,122,26,.65),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px -8px rgba(255,122,26,.8),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn-ghost{border-color:var(--line2);background:rgba(247,241,230,.04)}
+.btn-ghost:hover{border-color:rgba(255,166,43,.6);background:rgba(255,166,43,.08)}
+.checks li{position:relative;padding-left:28px;color:var(--muted)}
+.checks li+li{margin-top:8px}
+.checks li::before{
+  content:"";position:absolute;left:0;top:.2em;width:18px;height:18px;border-radius:50%;
+  background:rgba(255,166,43,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFA62B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center/12px no-repeat;
+}
+
+/* ---------- Header ---------- */
+.nav{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top);transition:background-color .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(15,14,12,.78);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.03em;font-size:1.15rem}
+.logo svg{width:34px;height:34px}
+.menu{display:flex;align-items:center;gap:6px}
+.menu a{text-decoration:none;padding:.55em .9em;border-radius:999px;color:var(--muted);font-weight:500;font-size:.95rem;transition:color .2s,background-color .2s}
+.menu a:hover{color:var(--crema);background:rgba(247,241,230,.06)}
+.nav .btn{--h:44px;font-size:.92rem}
+.burger{display:none;width:46px;height:46px;border-radius:14px;border:1px solid var(--line2);background:rgba(247,241,230,.04);cursor:pointer;place-items:center}
+.burger span{display:block;width:18px;height:2px;background:var(--crema);border-radius:2px;position:relative;transition:transform .3s,background-color .3s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--crema);border-radius:2px;transition:transform .3s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:900px){
+  .burger{display:grid}
+  .nav-cta{display:none}
+  .menu{
+    position:absolute;left:var(--pad);right:var(--pad);top:calc(72px + env(safe-area-inset-top));flex-direction:column;align-items:stretch;gap:2px;padding:10px;
+    background:rgba(21,19,16,.97);border:1px solid var(--line2);border-radius:22px;box-shadow:0 30px 60px -20px #000;
+    opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s
+  }
+  .menu.open{opacity:1;visibility:visible;transform:none}
+  .menu a{padding:14px 16px;font-size:1.05rem}
+  .menu .btn{margin-top:6px;--h:52px}
+}
+@media (min-width:901px){.menu .menu-cta{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{padding-top:calc(96px + env(safe-area-inset-top));padding-bottom:clamp(40px,6vw,80px);overflow:hidden;isolation:isolate}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-2;
+  background:
+    radial-gradient(60% 50% at 50% 38%,rgba(255,122,26,.28),transparent 70%),
+    radial-gradient(40% 35% at 85% 90%,rgba(255,166,43,.16),transparent 70%),
+    radial-gradient(35% 30% at 10% 80%,rgba(255,90,10,.14),transparent 70%);
+}
+.hero::after{ /* líneas de horizonte */
+  content:"";position:absolute;inset:auto 0 0;height:45%;z-index:-1;opacity:.5;
+  background:repeating-linear-gradient(180deg,transparent 0 22px,rgba(255,166,43,.07) 22px 23px);
+  -webkit-mask:linear-gradient(transparent,#000 60%);mask:linear-gradient(transparent,#000 60%);
+}
+.hero-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:clamp(12px,2vw,20px)}
+.hero-top p{color:var(--soft);font-size:.9rem}
+.hero-stage{display:grid;grid-template-columns:1fr minmax(240px,28%) 1fr;column-gap:clamp(20px,3vw,48px)}
+.hero h1{grid-column:1/-1;grid-row:1;position:relative;z-index:0;font-weight:700;line-height:.8;text-align:center}
+.mega{
+  display:block;font-size:var(--mega);letter-spacing:-.068em;white-space:nowrap;padding-bottom:.06em;margin-inline:-.04em;
+  background:linear-gradient(180deg,#FFF9EE 0%,var(--crema) 40%,rgba(247,241,230,.55) 70%,rgba(247,241,230,.08) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.faro{position:relative;grid-column:2;grid-row:1/3;margin-top:calc(var(--mega)*.12);display:grid;justify-items:center;align-self:start}
+.faro-svg{position:relative;z-index:3;width:min(100%,300px);height:auto;filter:drop-shadow(0 0 40px rgba(255,122,26,.35)) drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+.beam{
+  position:absolute;z-index:1;left:50%;width:min(78vw,1100px);height:clamp(160px,30vw,360px);
+  transform-origin:0 50%;translate:0 -50%;pointer-events:none;mix-blend-mode:screen;
+  clip-path:polygon(0 48.5%,100% 0,100% 100%,0 51.5%);
+  background:linear-gradient(90deg,rgba(255,240,210,.95) 0%,rgba(255,180,80,.6) 12%,rgba(255,130,30,.22) 45%,transparent 80%);
+  filter:blur(3px);animation:sweep 9s linear infinite
+}
+.beam.b2{animation-delay:-4.5s}
+.halo{position:absolute;z-index:2;left:50%;width:clamp(120px,16vw,220px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,246,225,.95) 0%,rgba(255,190,90,.55) 22%,rgba(255,122,26,.18) 48%,transparent 70%);
+  mix-blend-mode:screen;animation:flash 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes sweep{
+  0%{transform:scaleX(1);opacity:.9}
+  25%{transform:scaleX(.02);opacity:.35}
+  50%{transform:scaleX(-1);opacity:.9}
+  75%{transform:scaleX(-.02);opacity:.15}
+  100%{transform:scaleX(1);opacity:.9}
+}
+@keyframes flash{0%,100%{opacity:.55;scale:.85}50%{opacity:1;scale:1.25}}
+.orb{position:absolute;border-radius:50%;pointer-events:none;animation:float 9s ease-in-out infinite}
+.orb.sphere{background:radial-gradient(circle at 32% 28%,#FFF4DC 0 3%,#FFC56B 12%,#FF8A1F 38%,#A83A05 68%,#2A0F03 100%);box-shadow:0 30px 70px -10px rgba(255,122,26,.55),inset -14px -20px 40px rgba(0,0,0,.4)}
+.orb.dark{background:radial-gradient(circle at 30% 25%,#5a4a3d 0,#231c16 35%,#0c0a08 75%);box-shadow:inset 3px 4px 6px rgba(255,166,43,.45),inset -8px -10px 20px rgba(0,0,0,.6),0 20px 40px -10px #000}
+.orb.torus{
+  border-radius:50%;background:conic-gradient(from 200deg,#2a0f03,#FF7A1A,#FFE1AD,#FFA62B,#7a2a04,#2a0f03,#FF8A1F,#2a0f03);
+  -webkit-mask:radial-gradient(circle,transparent 34%,#000 35.5%);mask:radial-gradient(circle,transparent 34%,#000 35.5%);
+  transform:rotateX(62deg) rotateZ(-18deg);filter:drop-shadow(0 10px 20px rgba(255,122,26,.4));animation:spin 18s linear infinite
+}
+.orb.pill{border-radius:999px;background:linear-gradient(160deg,#FFE7BF 0%,#FFA62B 30%,#FF7A1A 60%,#6b2503 100%);box-shadow:inset -6px -8px 14px rgba(0,0,0,.35),inset 4px 4px 8px rgba(255,255,255,.4),0 20px 40px -10px rgba(255,122,26,.5);rotate:-35deg}
+.o1{width:42%;aspect-ratio:1;left:-34%;bottom:6%;z-index:1;animation-delay:-2s}
+.o2{width:15%;aspect-ratio:1;right:-14%;top:30%;z-index:4;animation-delay:-5s}
+.o3{width:52%;aspect-ratio:1;right:-50%;bottom:-4%;z-index:4}
+.o4{width:26%;aspect-ratio:2.4;left:-50%;top:30%;z-index:1;animation-delay:-7s}
+.o5{width:9%;aspect-ratio:1;left:-8%;top:56%;z-index:4;animation-delay:-3s}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@keyframes spin{to{transform:rotateX(62deg) rotateZ(342deg)}}
+.hero-lead{grid-column:1;grid-row:2;align-self:end;position:relative;z-index:5;padding-bottom:10px}
+.hero-lead p{color:var(--muted);font-size:clamp(1.05rem,.95rem + .45vw,1.3rem);max-width:30ch;text-wrap:pretty}
+.hero-lead strong{color:var(--crema);font-weight:600}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-card{grid-column:3;grid-row:2;align-self:end;justify-self:end;position:relative;z-index:5;width:min(100%,340px);padding:22px;
+  background:linear-gradient(180deg,rgba(247,241,230,.07),rgba(247,241,230,.02)),rgba(21,19,16,.6);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.hero-card h2{font-size:1rem;font-weight:600;letter-spacing:-.01em;margin-bottom:14px}
+.hero-card .checks li{font-size:.95rem}
+.live{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--soft)}
+.live b{color:var(--crema);font-size:1.6rem;letter-spacing:-.04em;line-height:1}
+@media (max-width:860px){
+  .hero-stage{grid-template-columns:1fr}
+  .faro{grid-column:1;grid-row:2;margin-top:calc(var(--mega)*-.32);width:min(52vw,250px);justify-self:center}
+  .hero-lead{grid-column:1;grid-row:3;padding-top:28px}
+  .hero-card{grid-column:1;grid-row:4;justify-self:stretch;width:auto;margin-top:22px}
+  .hero-lead p{max-width:40ch}
+}
+@media (max-width:420px){.hero-ctas .btn{flex:1 1 100%}}
+
+/* ---------- Marquee ciudades ---------- */
+.band{border-block:1px solid var(--line);overflow:hidden;padding:16px 0;background:linear-gradient(90deg,rgba(255,122,26,.06),transparent 30%,transparent 70%,rgba(255,122,26,.06))}
+.band-track{display:flex;width:max-content;animation:marquee 38s linear infinite}
+.band-track span{display:flex;align-items:center;gap:28px;padding-right:28px;font-size:clamp(1.1rem,2.4vw,1.6rem);font-weight:600;letter-spacing:-.03em;color:var(--soft);white-space:nowrap}
+.band-track span i{width:8px;height:8px;border-radius:50%;background:var(--amb);box-shadow:0 0 12px rgba(255,166,43,.8)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- Rubros ---------- */
+.rubros-card{padding:clamp(24px,4vw,52px);overflow:hidden}
+.rubros-card::before{content:"";position:absolute;inset:-30% -10% auto auto;width:60%;aspect-ratio:1;background:radial-gradient(circle,rgba(255,122,26,.22),transparent 65%);pointer-events:none}
+.rubros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;position:relative}
+.rubros li{display:flex;align-items:center;gap:12px;padding:clamp(16px,2.2vw,26px) clamp(14px,2vw,22px);background:#12100e;font-weight:600;letter-spacing:-.02em;font-size:clamp(.95rem,.9rem + .25vw,1.08rem);transition:background-color .3s}
+.rubros li:hover{background:#1a1612}
+.rubros svg{width:30px;height:30px;flex:none;padding:6px;border-radius:10px;background:rgba(255,166,43,.1);color:var(--amb);box-shadow:inset 0 0 0 1px rgba(255,166,43,.2)}
+@media (max-width:479px){.rubros li{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 14px}.rubros-card{padding:22px 16px}}
+@media (min-width:700px){.rubros{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1080px){.rubros{grid-template-columns:repeat(5,1fr)}}
+
+/* ---------- Servicios ---------- */
+.svc-grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:640px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1120px){.svc-grid{grid-template-columns:repeat(4,1fr)}}
+.svc{display:flex;flex-direction:column;padding:14px 14px 26px;overflow:hidden;transition:transform .4s var(--ease),border-color .4s}
+.svc:hover{transform:translateY(-6px);border-color:rgba(255,166,43,.35)}
+.svc-art{position:relative;height:190px;border-radius:18px;display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(70% 70% at 50% 60%,rgba(255,122,26,.35),transparent 70%),linear-gradient(180deg,#1d1915,#100e0c);border:1px solid var(--line)}
+.svc-art svg{width:78%;height:auto;max-height:170px;transition:transform .6s var(--ease)}
+.svc:hover .svc-art svg{transform:scale(1.06) rotate(-2deg)}
+.svc h3{font-size:1.35rem;letter-spacing:-.035em;line-height:1.1;margin:22px 10px 10px}
+.svc p{color:var(--muted);margin:0 10px 18px;font-size:.98rem}
+.svc .checks{margin:auto 10px 0}
+.svc .checks li{font-size:.94rem}
+
+/* ---------- Trabajos ---------- */
+.works{display:grid;gap:clamp(56px,8vw,110px)}
+.work{display:grid;gap:clamp(22px,3vw,36px)}
+.stage{position:relative;padding-bottom:7%}
+.browser{
+  position:relative;width:85%;border-radius:clamp(12px,1.4vw,20px);overflow:hidden;background:#1a1714;
+  border:1px solid var(--line2);box-shadow:0 40px 80px -30px rgba(0,0,0,.9),0 0 0 1px rgba(0,0,0,.4),0 0 120px -40px rgba(255,122,26,.45)
+}
+.browser-bar{display:flex;align-items:center;gap:12px;height:clamp(28px,3vw,40px);padding:0 clamp(10px,1.2vw,16px);background:linear-gradient(180deg,#24201c,#1a1714);border-bottom:1px solid var(--line)}
+.dots{display:flex;gap:6px}
+.dots i{width:clamp(7px,.8vw,11px);aspect-ratio:1;border-radius:50%;background:#3a332d}
+.dots i:first-child{background:#FF7A1A}.dots i:nth-child(2){background:#FFA62B}
+.url{flex:1;max-width:420px;margin-inline:auto;display:flex;align-items:center;justify-content:center;gap:6px;height:66%;border-radius:999px;background:rgba(247,241,230,.06);color:var(--soft);font-size:clamp(.62rem,.9vw,.8rem);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 10px}
+.url svg{width:10px;height:10px;flex:none}
+.screen{position:relative;display:block;width:100%;padding:0;margin:0;border:0;overflow:hidden;background:#0b0a09;cursor:zoom-in;text-align:left}
+.browser .screen{aspect-ratio:16/10}
+.screen:focus-visible{outline:3px solid var(--amb);outline-offset:-3px}
+.shot{display:block;width:100%;height:auto;transform:translate3d(0,0,0);transition:transform 1.2s cubic-bezier(.6,0,.3,1);will-change:transform}
+.stage:hover .shot,.screen:focus-visible .shot{transform:translate3d(0,var(--dist,0),0);transition-duration:var(--dur,8s);transition-timing-function:cubic-bezier(.45,.05,.55,.95)}
+.shot-frame{position:absolute;top:0;left:0;max-width:none;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
+.zoom-hint{position:absolute;left:12px;bottom:12px;z-index:2;display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(15,14,12,.78);color:var(--crema);font-size:.78rem;font-weight:600;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid var(--line2);opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s;pointer-events:none}
+.zoom-hint svg{width:13px;height:13px}
+.screen:hover .zoom-hint,.screen:focus-visible .zoom-hint{opacity:1;transform:none}
+@media (hover:none){.zoom-hint{opacity:1;transform:none}}
+.phone .zoom-hint{display:none}
+.work:nth-child(even) .zoom-hint{left:auto;right:12px}
+@media (max-width:640px){.zoom-hint{padding:8px;bottom:8px;left:8px}.work:nth-child(even) .zoom-hint{right:8px}.zoom-hint .zh-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+
+.phone{
+  position:absolute;right:1%;bottom:0;width:23%;aspect-ratio:9/19.5;container-type:inline-size;border-radius:16%/7.4%;
+  background:linear-gradient(145deg,#4a4038 0%,#14110f 30%,#0b0a09 60%,#3a312a 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 0 0 4px #0b0a09,0 40px 70px -20px rgba(0,0,0,.95),0 0 60px -14px rgba(255,122,26,.5);
+  z-index:3;transition:transform .5s var(--ease)
+}
+.phone::before,.phone::after{content:"";position:absolute;width:1.6%;background:#2b2520;border-radius:2px}
+.phone::before{left:-1.2%;top:18%;height:9%}
+.phone::after{right:-1.2%;top:24%;height:14%}
+.phone .screen{position:absolute;inset:3.8cqi;width:auto;border-radius:12cqi;transform:translateZ(0)}
+.island{position:absolute;z-index:4;top:6.6cqi;left:50%;translate:-50% 0;width:30cqi;height:8.6cqi;border-radius:99px;background:#000;pointer-events:none}
+.stage:hover .phone{transform:translateY(-8px)}
+.work:nth-child(even) .browser{margin-left:auto}
+.work:nth-child(even) .phone{right:auto;left:1%}
+@media (max-width:640px){.browser{width:88%}.phone{width:30%}}
+
+.work-info{display:grid;gap:18px 32px;align-items:center;grid-template-columns:1fr;padding-top:24px;border-top:1px solid var(--line)}
+@media (min-width:900px){.work-info{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) auto}}
+.work-title{display:flex;gap:16px;align-items:baseline}
+.work-num{font-size:.85rem;font-weight:700;color:var(--amb);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.work h3{font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);letter-spacing:-.05em;line-height:1}
+.work-tag{color:var(--soft);margin-top:6px;font-size:.95rem}
+.work .checks{display:grid;gap:8px}
+.work .checks li+li{margin-top:0}
+@media (min-width:560px) and (max-width:899px){.work .checks{grid-template-columns:1fr 1fr}}
+
+/* FinanzasPro */
+.fin{display:grid;gap:clamp(28px,4vw,56px);align-items:center;padding:clamp(24px,4vw,56px);overflow:hidden}
+.fin::before{content:"";position:absolute;right:-10%;top:50%;width:70%;aspect-ratio:1;translate:0 -50%;background:radial-gradient(circle,rgba(255,122,26,.32),transparent 62%);pointer-events:none}
+@media (min-width:960px){.fin{grid-template-columns:.85fr 1.15fr}}
+.fin-copy{position:relative;z-index:2}
+.fin-copy p.lead{margin-top:14px}
+.fin-copy .checks{margin:22px 0 28px}
+.fin-badge{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:6px 12px;border-radius:999px;background:rgba(255,166,43,.1);color:var(--amb);font-size:.82rem;font-weight:600;border:1px solid rgba(255,166,43,.25)}
+.fin-phones{position:relative;display:flex;justify-content:center;align-items:center;padding:4% 0 6%}
+.fin-phones .phone{position:relative;right:auto;left:auto;bottom:auto;flex:none;width:30%}
+.fin-phones .fin-c{width:38%;z-index:3;margin-inline:-8%}
+.fin-phones .fin-l{transform:rotate(-9deg) translateY(6%);z-index:1;filter:brightness(.78)}
+.fin-phones .fin-r{transform:rotate(9deg) translateY(6%);z-index:1;filter:brightness(.78)}
+.fin-phones .phone:hover{filter:none}
+.fin-phones .fin-c:hover{transform:translateY(-8px)}
+.fin-phones .fin-l:hover{transform:rotate(-6deg) translateY(2%)}
+.fin-phones .fin-r:hover{transform:rotate(6deg) translateY(2%)}
+.fin-phones .screen img{width:100%;height:100%;object-fit:cover;object-position:top}
+.fin-glow{position:absolute;left:15%;right:15%;bottom:2%;height:18%;background:radial-gradient(50% 50% at 50% 50%,rgba(255,122,26,.55),transparent 70%);filter:blur(20px);z-index:0}
+
+/* ---------- Sobre mí ---------- */
+.about-card{display:grid;gap:clamp(24px,4vw,56px);padding:clamp(14px,1.6vw,20px);align-items:center;overflow:hidden}
+@media (min-width:900px){.about-card{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
+.photo{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:linear-gradient(160deg,#FFB347,#FF7A1A 55%,#C24A06)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform 1.2s var(--ease)}
+.about-card:hover .photo img{transform:scale(1.03)}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(15,14,12,.55));pointer-events:none}
+.photo.is-missing img{display:none}
+.photo.is-missing::before{content:"D";position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(6rem,20vw,14rem);font-weight:800;letter-spacing:-.08em;color:rgba(15,14,12,.35)}
+.photo-tag{position:absolute;left:16px;bottom:16px;z-index:2;display:flex;align-items:center;gap:10px;padding:10px 14px 10px 10px;border-radius:999px;background:rgba(15,14,12,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line2);font-size:.88rem;font-weight:600}
+.photo-tag i{width:10px;height:10px;border-radius:50%;background:#53d769;box-shadow:0 0 10px #53d769}
+.about-copy{padding:clamp(6px,2vw,28px) clamp(6px,2vw,32px) clamp(14px,2vw,28px)}
+.about-copy .h2{font-size:clamp(2.2rem,1.2rem + 4.2vw,4.8rem)}
+.about-copy p{color:var(--muted);margin-top:18px;max-width:54ch}
+.about-copy p strong{color:var(--crema);font-weight:600}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.pills li{padding:8px 14px;border-radius:999px;border:1px solid var(--line2);font-size:.88rem;font-weight:500;color:var(--crema);background:rgba(247,241,230,.03)}
+.sign{display:flex;align-items:center;gap:14px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.sign b{font-size:1.05rem;letter-spacing:-.02em}
+.sign span{display:block;color:var(--soft);font-size:.88rem}
+
+/* ---------- Cifras ---------- */
+.stats{display:grid;gap:16px}
+@media (min-width:980px){.stats{grid-template-columns:1.55fr 1fr}}
+.stat-main{padding:clamp(22px,3.4vw,44px);overflow:hidden}
+.stat-main h3{font-size:clamp(1.25rem,1rem + 1vw,1.75rem);letter-spacing:-.035em;line-height:1.15;max-width:22ch}
+.big{display:flex;align-items:baseline;flex-wrap:wrap;gap:.18em .3em;margin-top:clamp(18px,3vw,28px);font-weight:700;letter-spacing:-.06em;line-height:.9}
+.big small{font-size:clamp(1.3rem,1rem + 1.6vw,2.4rem);color:var(--soft);font-weight:600;letter-spacing:-.03em}
+.big span{font-size:clamp(3.6rem,2rem + 7vw,7.5rem)}
+.big .accent{padding-right:.04em}
+.stat-row{display:grid;gap:18px;margin-top:clamp(24px,3vw,36px);align-items:end}
+@media (min-width:640px){.stat-row{grid-template-columns:minmax(180px,.8fr) 1.2fr}}
+.bars{display:flex;align-items:flex-end;gap:14px;height:180px;padding:16px;border-radius:18px;background:#100e0c;border:1px solid var(--line)}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;height:100%;font-size:.8rem;color:var(--soft);font-weight:600}
+.bar i{display:block;width:100%;border-radius:10px 10px 4px 4px;transform-origin:bottom;transition:transform 1.4s var(--ease)}
+.bar:first-child i{height:12%;background:linear-gradient(180deg,#5b4d42,#2a231d)}
+.bar:last-child i{height:81%;background:linear-gradient(180deg,#FFD08A,var(--amb) 30%,var(--amb2));box-shadow:0 0 30px rgba(255,122,26,.5)}
+.js .bars:not(.is-in) .bar i{transform:scaleY(0)}
+.minis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini{padding:16px;border-radius:18px;background:#100e0c;border:1px solid var(--line)}
+.mini b{display:block;font-size:clamp(1.8rem,1.4rem + 1.4vw,2.5rem);letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.mini span{display:block;margin-top:6px;color:var(--soft);font-size:.86rem;line-height:1.35}
+.stat-side{padding:clamp(22px,3.4vw,44px);display:flex;flex-direction:column;justify-content:space-between;min-height:360px;overflow:hidden;
+  background:radial-gradient(90% 60% at 80% 100%,rgba(255,122,26,.45),transparent 70%),linear-gradient(180deg,rgba(247,241,230,.04),transparent),var(--card)}
+.stat-side .num{font-size:clamp(4rem,2.4rem + 6vw,8rem);font-weight:700;letter-spacing:-.07em;line-height:.85}
+.stat-side .num small{font-size:.35em;letter-spacing:-.03em;color:var(--amb)}
+.stat-side p{color:var(--muted);max-width:28ch;position:relative;z-index:2}
+.cube{position:absolute;right:-8%;bottom:-6%;width:62%;aspect-ratio:1;pointer-events:none}
+
+/* ---------- Proceso ---------- */
+.steps{display:grid;gap:16px;counter-reset:step;position:relative}
+@media (min-width:700px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1120px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{padding:26px 24px 28px;overflow:hidden;transition:border-color .4s,transform .4s var(--ease)}
+.step:hover{border-color:rgba(255,166,43,.35);transform:translateY(-4px)}
+.step-n{display:flex;align-items:center;justify-content:space-between;margin-bottom:46px}
+.step-n b{font-size:3.4rem;font-weight:700;letter-spacing:-.07em;line-height:.8;background:linear-gradient(180deg,var(--amb),rgba(255,122,26,.15));-webkit-background-clip:text;background-clip:text;color:transparent}
+.step-n span{font-size:.78rem;font-weight:600;color:var(--soft);padding:6px 10px;border-radius:999px;border:1px solid var(--line2)}
+.step h3{font-size:1.35rem;letter-spacing:-.035em;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.97rem}
+.step::after{content:"";position:absolute;left:24px;right:24px;top:96px;height:1px;background:linear-gradient(90deg,var(--amb),transparent)}
+
+/* ---------- Contacto ---------- */
+.cta-card{display:grid;gap:clamp(28px,4vw,56px);padding:clamp(24px,5vw,72px);overflow:hidden;align-items:center;
+  background:radial-gradient(60% 80% at 0% 100%,rgba(255,122,26,.4),transparent 65%),radial-gradient(50% 60% at 100% 0%,rgba(255,166,43,.18),transparent 60%),linear-gradient(180deg,rgba(247,241,230,.04),transparent),var(--card)}
+@media (min-width:960px){.cta-card{grid-template-columns:1.1fr .9fr}}
+.cta-card .h2{font-size:clamp(2.3rem,1.2rem + 5vw,5.4rem)}
+.cta-card .btn-primary{--h:60px;font-size:1.08rem;margin-top:30px}
+.cta-note{display:flex;align-items:center;gap:8px;margin-top:16px;color:var(--soft);font-size:.9rem}
+.form{display:grid;gap:14px;padding:clamp(20px,3vw,32px);border-radius:22px;background:rgba(15,14,12,.72);border:1px solid var(--line2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.form h3{font-size:1.2rem;letter-spacing:-.03em}
+.form label{display:grid;gap:6px;font-size:.88rem;font-weight:600;color:var(--muted)}
+.form input,.form select,.form textarea{width:100%;min-height:50px;padding:12px 14px;border-radius:14px;border:1px solid var(--line2);background:#12100e;font-size:1rem;color:var(--crema);transition:border-color .2s,box-shadow .2s}
+.form textarea{min-height:96px;resize:vertical}
+.form select{appearance:none;background:#12100e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFA62B' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 14px center/16px no-repeat;padding-right:40px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--amb);box-shadow:0 0 0 3px rgba(255,166,43,.25)}
+.form ::placeholder{color:rgba(247,241,230,.38)}
+.form .btn{width:100%;margin-top:4px}
+
+/* ---------- Footer ---------- */
+footer{padding:clamp(40px,6vw,72px) 0 calc(28px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.foot{display:grid;gap:28px}
+@media (min-width:800px){.foot{grid-template-columns:1.4fr 1fr 1fr;align-items:start}}
+.foot p{color:var(--soft);margin-top:12px;max-width:34ch;font-size:.95rem}
+.foot h2{font-size:.82rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:12px}
+.foot ul a{display:inline-block;padding:5px 0;text-decoration:none;color:var(--muted)}
+.foot ul a:hover{color:var(--amb)}
+.foot-big{margin-top:clamp(36px,6vw,64px);font-size:clamp(3rem,15vw,13rem);font-weight:700;letter-spacing:-.075em;line-height:.8;text-align:center;white-space:nowrap;user-select:none;
+  background:linear-gradient(180deg,rgba(247,241,230,.14),rgba(247,241,230,0) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line);color:var(--soft);font-size:.86rem}
+.foot-bottom a{color:var(--muted)}
+
+/* WhatsApp flotante */
+.wa-float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:40;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#1a0d02;
+  background:linear-gradient(180deg,#FFBE5C,var(--amb) 45%,var(--amb2));box-shadow:0 12px 30px -6px rgba(255,122,26,.7),inset 0 1px 0 rgba(255,255,255,.5);transition:transform .3s var(--ease),opacity .3s}
+.wa-float svg{width:28px;height:28px}
+.wa-float:hover{transform:scale(1.07)}
+.js .wa-float.hide{opacity:0;pointer-events:none;transform:scale(.8)}
+
+/* ---------- Lightbox ---------- */
+.lb{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0c0b0a;color:var(--crema)}
+.lb[open]{display:flex;flex-direction:column;animation:lbIn .3s var(--ease)}
+.lb::backdrop{background:rgba(0,0,0,.7)}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+.lb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:calc(12px + env(safe-area-inset-top)) var(--pad) 12px;border-bottom:1px solid var(--line);background:rgba(15,14,12,.9)}
+.lb-title{font-weight:700;letter-spacing:-.02em;font-size:1.05rem}
+.lb-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lb-toggle{display:flex;padding:4px;border-radius:999px;border:1px solid var(--line2)}
+.lb-toggle button{border:0;background:none;cursor:pointer;padding:8px 14px;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--muted)}
+.lb-toggle button[aria-pressed="true"]{background:var(--amb);color:#1a0d02}
+.lb-actions .btn{--h:42px;font-size:.88rem;padding:0 1.1em}
+.lb-close{width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:rgba(247,241,230,.06);cursor:pointer;display:grid;place-items:center;transition:background-color .2s}
+.lb-close:hover{background:rgba(255,166,43,.18)}
+.lb-close svg{width:20px;height:20px}
+.lb-body{flex:1;overflow:auto;overscroll-behavior:contain;padding:clamp(12px,3vw,32px) var(--pad) calc(32px + env(safe-area-inset-bottom))}
+.lb-body img{margin-inline:auto;width:100%;height:auto;border-radius:14px;box-shadow:0 30px 80px -20px #000}
+.lb-body.desktop img{max-width:1280px}
+.lb-body.mobile img{max-width:430px}
+.lb-body iframe{width:100%;height:100%;min-height:70vh;border:0;border-radius:14px;background:#fff;margin-inline:auto}
+.lb-body.mobile iframe{max-width:400px}
+
+/* ---------- Animaciones de entrada ---------- */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.is-in{opacity:1;transform:none}
+
+/* Bucle automático en pantallas táctiles */
+@keyframes autoscroll{0%,10%{transform:translate3d(0,0,0)}45%,55%{transform:translate3d(0,var(--dist,0),0)}90%,100%{transform:translate3d(0,0,0)}}
+@media (hover:none) and (prefers-reduced-motion:no-preference){
+  .stage .shot{animation:autoscroll var(--loop,24s) ease-in-out infinite;animation-play-state:paused}
+  .stage.in-view .shot{animation-play-state:running}
+}
+
+/* ---------- Movimiento reducido ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .beam{animation:none;opacity:.7}
+  .beam.b2{transform:scaleX(-1);opacity:.45}
+  .halo{animation:none;opacity:.85}
+  .orb{animation:none}
+  .band-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}
+  .band-track span[aria-hidden]{display:none}
+  .stage:hover .shot,.screen:focus-visible .shot{transform:none}
+  .stage:hover .phone{transform:none}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- Gradientes compartidos para ilustraciones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gAmb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE2B0"/><stop offset=".3" stop-color="#FFA62B"/><stop offset=".65" stop-color="#FF7A1A"/><stop offset="1" stop-color="#6E2603"/></linearGradient>
+    <linearGradient id="gAmbV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD08A"/><stop offset=".45" stop-color="#FF9A26"/><stop offset="1" stop-color="#8A3004"/></linearGradient>
+    <linearGradient id="gDark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3f36"/><stop offset=".35" stop-color="#1e1915"/><stop offset="1" stop-color="#0a0908"/></linearGradient>
+    <linearGradient id="gBeam" x1="0" x2="1"><stop offset="0" stop-color="#FFC56B" stop-opacity=".95"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gRim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC56B"/><stop offset=".5" stop-color="#FF7A1A" stop-opacity=".4"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></linearGradient>
+    <radialGradient id="gOrb" cx=".34" cy=".3" r=".75"><stop offset="0" stop-color="#FFF4DC"/><stop offset=".14" stop-color="#FFC56B"/><stop offset=".45" stop-color="#FF8A1F"/><stop offset=".8" stop-color="#9A3604"/><stop offset="1" stop-color="#2A0F03"/></radialGradient>
+    <radialGradient id="gScreen" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#FFE7BF"/><stop offset=".4" stop-color="#FFA62B"/><stop offset="1" stop-color="#C24A06"/></radialGradient>
+    <!-- Faro -->
+    <linearGradient id="fTower" x1="0" x2="1"><stop offset="0" stop-color="#2b1a0e"/><stop offset=".2" stop-color="#8a6a4a"/><stop offset=".4" stop-color="#FFF7EA"/><stop offset=".55" stop-color="#EADCC4"/><stop offset=".82" stop-color="#7d5f44"/><stop offset="1" stop-color="#1f130a"/></linearGradient>
+    <linearGradient id="fStripe" x1="0" x2="1"><stop offset="0" stop-color="#3a1503"/><stop offset=".2" stop-color="#B8470A"/><stop offset=".4" stop-color="#FFB347"/><stop offset=".56" stop-color="#FF8A1F"/><stop offset=".82" stop-color="#9A3305"/><stop offset="1" stop-color="#250c02"/></linearGradient>
+    <linearGradient id="fDarkMetal" x1="0" x2="1"><stop offset="0" stop-color="#0d0a08"/><stop offset=".35" stop-color="#4a3a2e"/><stop offset=".5" stop-color="#FFB34D"/><stop offset=".62" stop-color="#3a2c22"/><stop offset="1" stop-color="#0d0a08"/></linearGradient>
+    <linearGradient id="fLamp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#FFE3A8"/><stop offset="1" stop-color="#FFA62B"/></linearGradient>
+    <radialGradient id="fRock" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#5a3a20"/><stop offset=".35" stop-color="#21170f"/><stop offset="1" stop-color="#0b0807"/></radialGradient>
+    <clipPath id="fTowerClip"><path d="M112 470 L188 470 L171 176 L129 176 Z"/></clipPath>
+  </defs>
+</svg>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Faro Studio, ir al inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#1c1814"/><path d="M20 12.2 39 6.5v11.4z" fill="url(#gBeam)"/><path d="M20 12.2 1 6.5v11.4z" fill="#FFA62B" opacity=".18"/><path d="M16.5 35l2-20h3l2 20z" fill="url(#fTower)"/><path d="M17.4 26h5.2l.5 4.6h-6.2z" fill="#FF7A1A"/><rect x="17" y="9.5" width="6" height="5.5" rx="1.2" fill="#FFC56B"/><path d="M15.8 9.8Q20 4 24.2 9.8z" fill="#F7F1E6"/></svg>
+      <span>Faro Studio</span>
+    </a>
+    <nav aria-label="Principal">
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+      <div class="menu" id="menu">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn btn-primary menu-cta" href="https://wa.me/51999999999?text=Hola%20Diego%2C%20quiero%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener">Cotiza por WhatsApp</a>
+      </div>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="https://wa.me/51999999999?text=Hola%20Diego%2C%20quiero%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener">Cotiza gratis<span class="sr-only"> por WhatsApp (se abre en una pestaña nueva)</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="eyebrow">Agendando proyectos · Diciembre</span>
+      <p>Diseño y desarrollo web para negocios en todo el Perú</p>
+    </div>
+    <div class="hero-stage">
+      <h1 id="hero-title"><span class="mega">Faro Studio</span><span class="sr-only"> — Páginas web que iluminan tu negocio en Perú</span></h1>
+
+      <div class="faro" aria-hidden="true">
+        <span class="beam" style="top:23.8%"></span>
+        <span class="beam b2" style="top:23.8%"></span>
+        <span class="halo" style="top:23.8%"></span>
+        <span class="orb sphere o1"></span>
+        <span class="orb dark o4" style="border-radius:999px;rotate:-30deg"></span>
+        <span class="orb sphere o2"></span>
+        <span class="orb torus o3"></span>
+        <span class="orb dark o5"></span>
+        <svg class="faro-svg" viewBox="0 0 300 520" width="300" height="520" focusable="false">
+          <!-- torre -->
+          <path d="M112 470 L188 470 L171 176 L129 176 Z" fill="url(#fTower)"/>
+          <g clip-path="url(#fTowerClip)">
+            <rect x="100" y="226" width="100" height="40" fill="url(#fStripe)"/>
+            <rect x="100" y="320" width="100" height="44" fill="url(#fStripe)"/>
+            <rect x="100" y="418" width="100" height="52" fill="url(#fStripe)"/>
+            <path d="M138 176 L131 470" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+          </g>
+          <!-- ventanas y puerta -->
+          <rect x="145" y="282" width="10" height="18" rx="5" fill="#1a0f08"/><rect x="147" y="285" width="6" height="12" rx="3" fill="#FFA62B" opacity=".75"/>
+          <rect x="145" y="378" width="10" height="18" rx="5" fill="#1a0f08"/><rect x="147" y="381" width="6" height="12" rx="3" fill="#FFA62B" opacity=".6"/>
+          <path d="M140 470 V452 a10 10 0 0 1 20 0 V470 Z" fill="#1a0f08"/>
+          <!-- balcón -->
+          <rect x="114" y="168" width="72" height="11" rx="3" fill="url(#fDarkMetal)"/>
+          <path d="M122 168 V152 M131 168 V152 M140 168 V152 M150 168 V152 M160 168 V152 M169 168 V152 M178 168 V152" stroke="#3a2c22" stroke-width="2.4"/>
+          <rect x="119" y="149" width="62" height="4" rx="2" fill="url(#fDarkMetal)"/>
+          <!-- linterna -->
+          <rect x="130" y="98" width="40" height="52" rx="3" fill="url(#fLamp)"/>
+          <path d="M143 98 V150 M157 98 V150" stroke="#2a1a0e" stroke-width="2.2" opacity=".75"/>
+          <rect x="130" y="98" width="40" height="52" rx="3" fill="none" stroke="#2a1a0e" stroke-width="2.4"/>
+          <!-- techo -->
+          <path d="M122 100 Q150 56 178 100 Z" fill="url(#fDarkMetal)"/>
+          <path d="M120 98 H180 V103 H120 Z" fill="#1a120c"/>
+          <line x1="150" y1="64" x2="150" y2="46" stroke="#4a3a2e" stroke-width="2.5"/>
+          <circle cx="150" cy="64" r="5" fill="url(#gOrb)"/>
+          <!-- rocas -->
+          <path d="M20 520 Q34 486 70 482 Q92 458 122 466 Q150 448 178 462 Q206 452 228 474 Q266 474 282 520 Z" fill="url(#fRock)"/>
+          <path d="M70 482 Q92 458 122 466 Q150 448 178 462 Q206 452 228 474" fill="none" stroke="#FFA62B" stroke-opacity=".55" stroke-width="1.6"/>
+          <path d="M40 506 Q60 498 84 503 M200 500 Q226 492 256 502" stroke="#FFA62B" stroke-opacity=".25" stroke-width="1.4" fill="none"/>
+        </svg>
+      </div>
+
+      <div class="hero-lead">
+        <p>Páginas web que <strong>iluminan tu negocio</strong> y llevan a tus clientes directo a tu WhatsApp. Diseño a medida, rápidas y listas para vender desde el primer día.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://wa.me/51999999999?text=Hola%20Diego%2C%20quiero%20cotizar%20una%20web" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.3A9.4 9.4 0 1 0 12 2.6z"/><path fill="currentColor" d="M8.7 7.3c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.8 1.9c.1.2 0 .5-.1.7l-.6.7c-.1.1-.1.3 0 .5a6.6 6.6 0 0 0 2.8 2.7c.2.1.4.1.5 0l.7-.7c.2-.2.4-.2.6-.1l1.9.8c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.4-1.4.6-2.2.4a8 8 0 0 1-6.3-6.3c-.2-.8 0-1.6.2-2.2z"/></svg>
+            Cotiza gratis por WhatsApp<span class="sr-only"> (se abre en una pestaña nueva)</span>
+          </a>
+          <a class="btn btn-ghost" href="#trabajos">Ver trabajos</a>
+        </div>
+      </div>
+
+      <div class="hero-card card">
+        <h2>Tu web incluye todo para vender</h2>
+        <ul class="checks">
+          <li>Diseño único, nada de plantillas</li>
+          <li>Se ve perfecta en cualquier celular</li>
+          <li>Botón de WhatsApp, Maps y redes</li>
+          <li>Lista para aparecer en Google</li>
+        </ul>
+        <div class="live"><b>4</b> proyectos en vivo que puedes visitar ahora mismo</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ciudades -->
+<div class="band" aria-label="Trabajo con negocios de todo el Perú">
+  <div class="band-track">
+    <span><i></i>Lima<i></i>Cajamarca<i></i>Arequipa<i></i>Trujillo<i></i>Cusco<i></i>Piura<i></i>Chiclayo<i></i>Huancayo<i></i>Iquitos</span>
+    <span aria-hidden="true"><i></i>Lima<i></i>Cajamarca<i></i>Arequipa<i></i>Trujillo<i></i>Cusco<i></i>Piura<i></i>Chiclayo<i></i>Huancayo<i></i>Iquitos</span>
+  </div>
+</div>
+
+<!-- ================= RUBROS ================= -->
+<section aria-labelledby="rubros-title">
+  <div class="wrap">
+    <div class="rubros-card card reveal">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Rubros</span>
+          <h2 class="h2" id="rubros-title">Negocios que <em>brillan</em> con Faro</h2>
+        </div>
+        <p class="lead">Si atiendes clientes, necesitas una web que te haga destacar. Estos son algunos rubros con los que trabajo.</p>
+      </div>
+      <ul class="rubros">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 2.5c-.6 1 .6 1.6 0 3M12 2.5c-.6 1 .6 1.6 0 3"/></svg>Cafeterías</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7v10M3.5 9.5v5M18 7v10M20.5 9.5v5M6 12h12"/></svg>Gimnasios</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10M10 20v-5h4v5"/></svg>Hospedajes</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2 0-3.5 2.5-3.5 6v4H17"/></svg>Restaurantes</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg>Clínicas y consultorios</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Tiendas y emprendimientos</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.2 7.8 20 18M8.2 16.2 20 6"/></svg>Salones y spas</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-2v18M12 8h8v13M8 8h.01M8 12h.01M8 16h.01M16 12h.01M16 16h.01M2 21h20"/></svg>Inmobiliarias</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg>Academias</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Apps y startups</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICIOS ================= -->
+<section id="servicios" aria-labelledby="servicios-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Servicios</span>
+        <h2 class="h2" id="servicios-title">Todo lo que necesitas<br>para <em>vender por internet</em></h2>
+      </div>
+      <p class="lead">Nada de webs bonitas que no venden. Cada proyecto está pensado para que tus visitas se conviertan en clientes.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc card reveal">
+        <div class="svc-art" aria-hidden="true">
+          <svg viewBox="0 0 200 150">
+            <g transform="translate(18 34) skewY(-8)">
+              <rect x="20" y="16" width="130" height="86" rx="12" fill="url(#gDark)" stroke="url(#gRim)" stroke-width="1.5"/>
+              <rect x="6" y="4" width="130" height="86" rx="12" fill="url(#gAmb)"/>
+              <rect x="6" y="4" width="130" height="16" rx="8" fill="#fff" opacity=".22"/>
+              <circle cx="17" cy="12" r="3" fill="#2a0f03" opacity=".6"/><circle cx="27" cy="12" r="3" fill="#2a0f03" opacity=".6"/>
+              <rect x="18" y="32" width="62" height="10" rx="5" fill="#2a0f03" opacity=".55"/>
+              <rect x="18" y="48" width="44" height="6" rx="3" fill="#2a0f03" opacity=".35"/>
+              <rect x="18" y="66" width="36" height="12" rx="6" fill="#FFF4DC"/>
+            </g>
+            <circle cx="160" cy="44" r="20" fill="url(#gOrb)"/>
+          </svg>
+        </div>
+        <h3>Web para tu negocio</h3>
+        <p>Una página moderna que cuenta quién eres, qué ofreces y cómo llegar. Ideal para negocios locales y emprendedores.</p>
+        <ul class="checks"><li>Diseño 100% a medida</li><li>Google Maps y redes sociales</li><li>Publicada en tu dominio</li></ul>
+      </article>
+      <article class="svc card reveal" style="--d:.08s">
+        <div class="svc-art" aria-hidden="true">
+          <svg viewBox="0 0 200 150">
+            <rect x="104" y="58" width="68" height="64" rx="14" fill="url(#gDark)" stroke="url(#gRim)" stroke-width="1.5"/>
+            <rect x="104" y="58" width="68" height="18" rx="9" fill="#FF7A1A" opacity=".8"/>
+            <circle cx="122" cy="92" r="4" fill="#FFA62B"/><circle cx="138" cy="92" r="4" fill="#5a4a3d"/><circle cx="154" cy="92" r="4" fill="#5a4a3d"/>
+            <circle cx="122" cy="106" r="4" fill="#5a4a3d"/><circle cx="138" cy="106" r="4" fill="#FFA62B"/>
+            <path d="M28 30h86a18 18 0 0 1 18 18v28a18 18 0 0 1-18 18H62l-22 18 4-18h-16a18 18 0 0 1-18-18V48a18 18 0 0 1 18-18z" fill="url(#gAmb)"/>
+            <path d="M28 30h86a18 18 0 0 1 18 18v4H10v-4a18 18 0 0 1 18-18z" fill="#fff" opacity=".2"/>
+            <rect x="28" y="54" width="70" height="8" rx="4" fill="#2a0f03" opacity=".5"/>
+            <rect x="28" y="68" width="46" height="8" rx="4" fill="#2a0f03" opacity=".35"/>
+          </svg>
+        </div>
+        <h3>Reservas y pedidos por WhatsApp</h3>
+        <p>Tu cliente elige, llena un formulario cortito y te llega la reserva o el pedido armadito a tu WhatsApp.</p>
+        <ul class="checks"><li>Formularios simples y rápidos</li><li>Mensaje listo para responder</li><li>Sin comisiones por pedido</li></ul>
+      </article>
+      <article class="svc card reveal" style="--d:.16s">
+        <div class="svc-art" aria-hidden="true">
+          <svg viewBox="0 0 200 150">
+            <path d="M58 52h84l8 80H50z" fill="url(#gAmb)"/>
+            <path d="M58 52h84l1.2 12H56.8z" fill="#fff" opacity=".25"/>
+            <path d="M142 52l8 80 14-12-7-62z" fill="#8A3004"/>
+            <path d="M80 60V44a20 20 0 0 1 40 0v16" fill="none" stroke="url(#gDark)" stroke-width="7" stroke-linecap="round"/>
+            <path d="M80 60V44a20 20 0 0 1 40 0v16" fill="none" stroke="#FFC56B" stroke-opacity=".5" stroke-width="1.5"/>
+            <circle cx="100" cy="94" r="15" fill="#2a0f03" opacity=".35"/>
+            <path d="M93 94l5 5 10-10" stroke="#FFF4DC" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="40" cy="40" r="11" fill="url(#gOrb)"/>
+          </svg>
+        </div>
+        <h3>Carta y catálogo digital</h3>
+        <p>Muestra tus productos, platos o planes con precios claros y fotos que antojan. Fácil de actualizar.</p>
+        <ul class="checks"><li>Categorías y precios ordenados</li><li>Fotos optimizadas que cargan rápido</li><li>Código QR para tu local</li></ul>
+      </article>
+      <article class="svc card reveal" style="--d:.24s">
+        <div class="svc-art" aria-hidden="true">
+          <svg viewBox="0 0 200 150">
+            <g transform="rotate(-14 100 75)">
+              <rect x="66" y="10" width="68" height="132" rx="16" fill="url(#gDark)" stroke="url(#gRim)" stroke-width="1.5"/>
+              <rect x="72" y="16" width="56" height="120" rx="11" fill="url(#gScreen)"/>
+              <rect x="88" y="21" width="24" height="6" rx="3" fill="#0b0a09"/>
+              <rect x="80" y="40" width="40" height="18" rx="5" fill="#2a0f03" opacity=".4"/>
+              <rect x="80" y="64" width="18" height="18" rx="5" fill="#FFF4DC" opacity=".7"/>
+              <rect x="102" y="64" width="18" height="18" rx="5" fill="#2a0f03" opacity=".3"/>
+              <rect x="80" y="88" width="40" height="6" rx="3" fill="#2a0f03" opacity=".35"/>
+              <rect x="80" y="100" width="28" height="6" rx="3" fill="#2a0f03" opacity=".25"/>
+            </g>
+            <circle cx="154" cy="104" r="16" fill="url(#gOrb)"/>
+            <circle cx="46" cy="40" r="8" fill="url(#gOrb)"/>
+          </svg>
+        </div>
+        <h3>Apps web a medida</h3>
+        <p>¿Tienes una idea más grande? Creo apps que se instalan en el celular, como FinanzasPro, sin pasar por la App Store.</p>
+        <ul class="checks"><li>Funcionan en iPhone y Android</li><li>Se instalan desde el navegador</li><li>Experiencia de app nativa</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRABAJOS ================= -->
+<section id="trabajos" aria-labelledby="trabajos-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Trabajos</span>
+        <h2 class="h2" id="trabajos-title">Webs que ya están<br><em>trabajando para mis clientes</em></h2>
+      </div>
+      <p class="lead">Pasa el mouse por cada vista para recorrer el sitio completo (en celular se recorren solitas). Haz clic para verlo en grande.</p>
+    </div>
+
+    <div class="works">
+      <!-- 01 Tilca -->
+      <article class="work reveal" aria-labelledby="w1">
+        <div class="stage">
+          <div class="browser">
+            <div class="browser-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>tilcacafecajamarca.vercel.app</span></div>
+            <button class="screen" type="button" data-kind="desktop" data-title="Tilca Café" data-url="https://tilcacafecajamarca.vercel.app/" data-desktop="img/tilca-desktop.webp" data-mobile="img/tilca-mobile.webp" aria-label="Ampliar la vista de escritorio de Tilca Café">
+              <img class="shot" src="img/tilca-desktop.webp" alt="Página completa de Tilca Café vista en computadora" width="1280" height="9008" loading="lazy" decoding="async" onerror="faroFallback(this)">
+              <span class="zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span class="zh-t">Ver en grande</span></span>
+            </button>
+          </div>
+          <div class="phone">
+            <span class="island" aria-hidden="true"></span>
+            <button class="screen" type="button" data-kind="mobile" data-title="Tilca Café" data-url="https://tilcacafecajamarca.vercel.app/" data-desktop="img/tilca-desktop.webp" data-mobile="img/tilca-mobile.webp" aria-label="Ampliar la vista móvil de Tilca Café">
+              <img class="shot" src="img/tilca-mobile.webp" alt="Página completa de Tilca Café vista en celular" width="459" height="16000" loading="lazy" decoding="async" onerror="faroFallback(this)">
+            </button>
+          </div>
+        </div>
+        <div class="work-info">
+          <div class="work-title"><span class="work-num">01</span><div><h3 id="w1">Tilca Café</h3><p class="work-tag">Cafetería de especialidad · Cajamarca</p></div></div>
+          <ul class="checks"><li>Carta digital con precios por categoría</li><li>Reserva de mesas y talleres por WhatsApp</li><li>Galería, ubicación y bolsa de trabajo</li></ul>
+          <a class="btn btn-primary" href="https://tilcacafecajamarca.vercel.app/" target="_blank" rel="noopener">Ver sitio en vivo<span class="sr-only"> de Tilca Café (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 02 Pulso -->
+      <article class="work reveal" aria-labelledby="w2">
+        <div class="stage">
+          <div class="browser">
+            <div class="browser-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>paginasgym.vercel.app</span></div>
+            <button class="screen" type="button" data-kind="desktop" data-title="Pulso Gym" data-url="https://paginasgym.vercel.app/" data-desktop="img/pulso-desktop.webp" data-mobile="img/pulso-mobile.webp" aria-label="Ampliar la vista de escritorio de Pulso Gym">
+              <img class="shot" src="img/pulso-desktop.webp" alt="Página completa de Pulso Gym vista en computadora" width="1280" height="3583" loading="lazy" decoding="async" onerror="faroFallback(this)">
+              <span class="zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span class="zh-t">Ver en grande</span></span>
+            </button>
+          </div>
+          <div class="phone">
+            <span class="island" aria-hidden="true"></span>
+            <button class="screen" type="button" data-kind="mobile" data-title="Pulso Gym" data-url="https://paginasgym.vercel.app/" data-desktop="img/pulso-desktop.webp" data-mobile="img/pulso-mobile.webp" aria-label="Ampliar la vista móvil de Pulso Gym">
+              <img class="shot" src="img/pulso-mobile.webp" alt="Página completa de Pulso Gym vista en celular" width="600" height="9702" loading="lazy" decoding="async" onerror="faroFallback(this)">
+            </button>
+          </div>
+        </div>
+        <div class="work-info">
+          <div class="work-title"><span class="work-num">02</span><div><h3 id="w2">Pulso Gym</h3><p class="work-tag">Gimnasio · San Isidro, Lima</p></div></div>
+          <ul class="checks"><li>Planes y precios clarísimos</li><li>Horarios de atención y clases</li><li>Clase de prueba gratis por WhatsApp</li></ul>
+          <a class="btn btn-primary" href="https://paginasgym.vercel.app/" target="_blank" rel="noopener">Ver sitio en vivo<span class="sr-only"> de Pulso Gym (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 03 Campo & Montaña -->
+      <article class="work reveal" aria-labelledby="w3">
+        <div class="stage">
+          <div class="browser">
+            <div class="browser-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>bungalow-sable.vercel.app</span></div>
+            <button class="screen" type="button" data-kind="desktop" data-title="Campo &amp; Montaña" data-url="https://bungalow-sable.vercel.app/" data-desktop="img/campo-desktop.webp" data-mobile="img/campo-mobile.webp" aria-label="Ampliar la vista de escritorio de Campo y Montaña">
+              <img class="shot" src="img/campo-desktop.webp" alt="Página completa del bungalow Campo y Montaña vista en computadora" width="1280" height="6297" loading="lazy" decoding="async" onerror="faroFallback(this)">
+              <span class="zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg><span class="zh-t">Ver en grande</span></span>
+            </button>
+          </div>
+          <div class="phone">
+            <span class="island" aria-hidden="true"></span>
+            <button class="screen" type="button" data-kind="mobile" data-title="Campo &amp; Montaña" data-url="https://bungalow-sable.vercel.app/" data-desktop="img/campo-desktop.webp" data-mobile="img/campo-mobile.webp" aria-label="Ampliar la vista móvil de Campo y Montaña">
+              <img class="shot" src="img/campo-mobile.webp" alt="Página completa del bungalow Campo y Montaña vista en celular" width="596" height="16000" loading="lazy" decoding="async" onerror="faroFallback(this)">
+            </button>
+          </div>
+        </div>
+        <div class="work-info">
+          <div class="work-title"><span class="work-num">03</span><div><h3 id="w3">Campo &amp; Montaña</h3><p class="work-tag">Bungalow y hospedaje · Cajamarca</p></div></div>
+          <ul class="checks"><li>Galería de espacios que enamora</li><li>Formulario de reserva directo a WhatsApp</li><li>Qué visitar y preguntas frecuentes</li></ul>
+          <a class="btn btn-primary" href="https://bungalow-sable.vercel.app/" target="_blank" rel="noopener">Ver sitio en vivo<span class="sr-only"> de Campo y Montaña (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 04 FinanzasPro -->
+      <article class="fin card reveal" aria-labelledby="w4">
+        <div class="fin-copy">
+          <span class="work-num">04 · App para iPhone</span>
+          <h3 id="w4" class="h2" style="margin-top:10px">FinanzasPro</h3>
+          <span class="fin-badge">Se instala desde Safari, sin App Store</span>
+          <p class="lead">Una app de finanzas personales en soles: controla tu balance, tus cuentas y tus presupuestos del mes en un solo lugar.</p>
+          <ul class="checks"><li>Balance, cuentas y presupuestos mensuales</li><li>Estadísticas de gastos por categoría</li><li>Funciona como app nativa en el iPhone</li></ul>
+          <a class="btn btn-primary" href="https://finanzasproios.vercel.app/" target="_blank" rel="noopener">Probar la app<span class="sr-only"> FinanzasPro (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <div class="fin-phones">
+          <span class="fin-glow" aria-hidden="true"></span>
+          <div class="phone fin-l">
+            <span class="island" aria-hidden="true"></span>
+            <button class="screen" type="button" data-kind="mobile" data-title="FinanzasPro · Estadísticas" data-url="https://finanzasproios.vercel.app/" data-mobile="img/finanzas-1.webp" aria-label="Ampliar la pantalla de estadísticas de FinanzasPro">
+              <img src="img/finanzas-1.webp" alt="Pantalla de estadísticas de FinanzasPro con gráfico de gastos por categoría" width="600" height="1298" loading="lazy" decoding="async" onerror="faroFallback(this)">
+            </button>
+          </div>
+          <div class="phone fin-c">
+            <span class="island" aria-hidden="true"></span>
+            <button class="screen" type="button" data-kind="mobile" data-title="FinanzasPro · Inicio" data-url="https://finanzasproios.vercel.app/" data-mobile="img/finanzas-2.webp" aria-label="Ampliar la pantalla de inicio de FinanzasPro">
+              <img src="img/finanzas-2.webp" alt="Pantalla de inicio de FinanzasPro con balance total, cuentas y presupuestos" width="600" height="1298" loading="lazy" decoding="async" onerror="faroFallback(this)">
+            </button>
+          </div>
+          <div class="phone fin-r">
+            <span class="island" aria-hidden="true"></span>
+            <button class="screen" type="button" data-kind="mobile" data-title="FinanzasPro · Movimientos" data-url="https://finanzasproios.vercel.app/" data-mobile="img/finanzas-3.webp" aria-label="Ampliar la pantalla de movimientos de FinanzasPro">
+              <img src="img/finanzas-3.webp" alt="Pantalla de movimientos de FinanzasPro con ingresos, gastos y lista de transacciones" width="600" height="1298" loading="lazy" decoding="async" onerror="faroFallback(this)">
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOBRE MÍ ================= -->
+<section id="sobre-mi" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="about-card card reveal">
+      <div class="photo">
+        <img src="img/diego.webp" alt="Diego, fundador de Faro Studio, sobre fondo naranja" width="800" height="1000" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('is-missing')">
+        <span class="photo-tag"><i aria-hidden="true"></i>Diego · Fundador de Faro Studio</span>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">Sobre mí</span>
+        <h2 class="h2" id="about-title">Creo webs <em>que hacen crecer y destacar a tu marca</em></h2>
+        <p>Soy <strong>Diego</strong>, diseñador y desarrollador web. Fundé Faro Studio con una idea simple: que cada negocio peruano, grande o chiquito, tenga una web que lo haga brillar como un faro en medio de tanto ruido.</p>
+        <p>Trabajas <strong>directamente conmigo</strong> de principio a fin: sin intermediarios, sin plantillas recicladas y sin floro. Te explico todo clarito y te acompaño también después del lanzamiento.</p>
+        <ul class="pills">
+          <li>Diseño + código en un solo lugar</li>
+          <li>Trato directo por WhatsApp</li>
+          <li>Soporte después de publicar</li>
+        </ul>
+        <div class="sign">
+          <svg width="44" height="44" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#1c1814"/><path d="M20 12.2 39 6.5v11.4z" fill="url(#gBeam)"/><path d="M20 12.2 1 6.5v11.4z" fill="#FFA62B" opacity=".18"/><path d="M16.5 35l2-20h3l2 20z" fill="url(#fTower)"/><path d="M17.4 26h5.2l.5 4.6h-6.2z" fill="#FF7A1A"/><rect x="17" y="9.5" width="6" height="5.5" rx="1.2" fill="#FFC56B"/><path d="M15.8 9.8Q20 4 24.2 9.8z" fill="#F7F1E6"/></svg>
+          <div><b>Diego</b><span>Diseño y desarrollo · Faro Studio</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CIFRAS ================= -->
+<!-- Ajusta estas cifras con tus datos reales -->
+<section aria-labelledby="cifras-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Resultados</span>
+        <h2 class="h2" id="cifras-title">Una buena web <em>se nota en tu WhatsApp</em></h2>
+      </div>
+      <p class="lead">Cuando tus clientes te encuentran rápido, entienden lo que ofreces y tienen un botón para escribirte, las consultas llegan solas.</p>
+    </div>
+    <div class="stats">
+      <div class="stat-main card reveal">
+        <h3>Visitas que terminan en una consulta por WhatsApp</h3>
+        <p class="big"><small>de</small><span data-count="12" data-suffix="%">12%</span><small>a</small><span class="accent" data-count="81" data-suffix="%">81%</span></p>
+        <div class="stat-row">
+          <div class="bars" role="img" aria-label="Gráfico: antes 12 por ciento, con Faro Studio 81 por ciento">
+            <div class="bar"><i></i>Antes</div>
+            <div class="bar"><i></i>Con Faro</div>
+          </div>
+          <div class="minis">
+            <div class="mini"><b data-count="4">4</b><span>proyectos en vivo entre webs y apps</span></div>
+            <div class="mini"><b data-count="7" data-suffix=" días">7 días</b><span>para lanzar una web de una página</span></div>
+            <div class="mini"><b data-count="100" data-suffix="%">100%</b><span>diseños a medida, cero plantillas</span></div>
+            <div class="mini"><b data-count="24" data-suffix=" h">24 h</b><span>máximo para responder tu mensaje</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="stat-side card reveal" style="--d:.1s">
+        <div>
+          <p class="num"><span data-count="360">360</span><small>px</small></p>
+          <p style="margin-top:14px">Tu web se ve perfecta desde el celular más chiquito hasta una pantalla gigante. Porque ahí es donde te buscan tus clientes.</p>
+        </div>
+        <svg class="cube" viewBox="0 0 200 200" aria-hidden="true">
+          <path d="M100 30l60 34v70l-60 34-60-34V64z" fill="url(#gDark)"/>
+          <path d="M100 30l60 34-60 34-60-34z" fill="#3a2f27"/>
+          <path d="M100 98l60-34v70l-60 34z" fill="url(#gAmb)" opacity=".9"/>
+          <path d="M100 30l60 34-60 34-60-34z" fill="none" stroke="#FFC56B" stroke-opacity=".6"/>
+          <circle cx="150" cy="40" r="14" fill="url(#gOrb)"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESO ================= -->
+<section id="proceso" aria-labelledby="proceso-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Proceso</span>
+        <h2 class="h2" id="proceso-title">Así trabajamos,<br><em>paso a paso</em></h2>
+      </div>
+      <p class="lead">Un proceso claro, sin vueltas. Siempre sabes en qué va tu web y qué sigue.</p>
+    </div>
+    <ol class="steps" style="list-style:none;padding:0;margin:0">
+      <li class="step card reveal"><div class="step-n"><b>01</b><span>Sin compromiso</span></div><h3>Conversamos</h3><p>Me cuentas de tu negocio por WhatsApp o una llamada corta. Entiendo qué vendes, a quién y qué necesitas lograr.</p></li>
+      <li class="step card reveal" style="--d:.08s"><div class="step-n"><b>02</b><span>Propuesta</span></div><h3>Diseño tu web</h3><p>Te muestro cómo se verá antes de programar nada. Ajustamos juntos hasta que te encante.</p></li>
+      <li class="step card reveal" style="--d:.16s"><div class="step-n"><b>03</b><span>Desarrollo</span></div><h3>La construyo</h3><p>Rápida, segura y adaptada a celular. Revisas cada avance y me das tu visto bueno.</p></li>
+      <li class="step card reveal" style="--d:.24s"><div class="step-n"><b>04</b><span>¡En línea!</span></div><h3>Lanzamos</h3><p>Publicamos en tu dominio, la conectamos a Google y te enseño a sacarle el jugo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section id="contacto" aria-labelledby="contacto-title">
+  <div class="wrap">
+    <div class="cta-card card reveal">
+      <div>
+        <span class="eyebrow">Contacto</span>
+        <h2 class="h2" id="contacto-title">¿Listo para que tu negocio <em>brille?</em></h2>
+        <p class="lead">Escríbeme hoy y te paso una propuesta sin compromiso. Cuéntame de tu negocio y lo vemos juntos.</p>
+        <a class="btn btn-primary" href="https://wa.me/51999999999?text=Hola%20Diego%2C%20quiero%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.3A9.4 9.4 0 1 0 12 2.6z"/><path fill="currentColor" d="M8.7 7.3c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.8 1.9c.1.2 0 .5-.1.7l-.6.7c-.1.1-.1.3 0 .5a6.6 6.6 0 0 0 2.8 2.7c.2.1.4.1.5 0l.7-.7c.2-.2.4-.2.6-.1l1.9.8c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.4-1.4.6-2.2.4a8 8 0 0 1-6.3-6.3c-.2-.8 0-1.6.2-2.2z"/></svg>
+          Escríbeme por WhatsApp<span class="sr-only"> (se abre en una pestaña nueva)</span>
+        </a>
+        <p class="cta-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFA62B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Respondo en menos de 24 horas</p>
+      </div>
+      <form class="form" id="wa-form" novalidate>
+        <h3>O arma tu mensaje aquí</h3>
+        <label>Tu nombre<input name="nombre" autocomplete="name" placeholder="Ej. Rosa Quispe" required></label>
+        <label>¿Qué tipo de negocio tienes?
+          <select name="rubro">
+            <option>Cafetería o restaurante</option>
+            <option>Gimnasio o academia</option>
+            <option>Hospedaje o turismo</option>
+            <option>Tienda o emprendimiento</option>
+            <option>Salud o belleza</option>
+            <option>Una app o idea nueva</option>
+            <option>Otro</option>
+          </select>
+        </label>
+        <label>Cuéntame qué necesitas<textarea name="mensaje" placeholder="Ej. Quiero una web con mi carta y reservas por WhatsApp"></textarea></label>
+        <button class="btn btn-primary" type="submit">Enviar por WhatsApp<span class="sr-only"> (se abre en una pestaña nueva)</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top" aria-label="Faro Studio, volver arriba">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#1c1814"/><path d="M20 12.2 39 6.5v11.4z" fill="url(#gBeam)"/><path d="M20 12.2 1 6.5v11.4z" fill="#FFA62B" opacity=".18"/><path d="M16.5 35l2-20h3l2 20z" fill="url(#fTower)"/><path d="M17.4 26h5.2l.5 4.6h-6.2z" fill="#FF7A1A"/><rect x="17" y="9.5" width="6" height="5.5" rx="1.2" fill="#FFC56B"/><path d="M15.8 9.8Q20 4 24.2 9.8z" fill="#F7F1E6"/></svg>
+          <span>Faro Studio</span>
+        </a>
+        <p>Páginas web que iluminan negocios en todo el Perú. Diseño a medida, rápidas y conectadas a tu WhatsApp.</p>
+      </div>
+      <nav aria-label="Secciones">
+        <h2>Explora</h2>
+        <ul><li><a href="#servicios">Servicios</a></li><li><a href="#trabajos">Trabajos</a></li><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#proceso">Proceso</a></li></ul>
+      </nav>
+      <div>
+        <h2>Trabajos</h2>
+        <ul>
+          <li><a href="https://tilcacafecajamarca.vercel.app/" target="_blank" rel="noopener">Tilca Café</a></li>
+          <li><a href="https://paginasgym.vercel.app/" target="_blank" rel="noopener">Pulso Gym</a></li>
+          <li><a href="https://bungalow-sable.vercel.app/" target="_blank" rel="noopener">Campo &amp; Montaña</a></li>
+          <li><a href="https://finanzasproios.vercel.app/" target="_blank" rel="noopener">FinanzasPro</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-big" aria-hidden="true">Faro Studio</p>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Faro Studio · Hecho con ☕ en Perú</span>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float hide" href="https://wa.me/51999999999?text=Hola%20Diego%2C%20quiero%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp (se abre en una pestaña nueva)">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.3A9.4 9.4 0 1 0 12 2.6z"/><path fill="currentColor" d="M8.7 7.3c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.8 1.9c.1.2 0 .5-.1.7l-.6.7c-.1.1-.1.3 0 .5a6.6 6.6 0 0 0 2.8 2.7c.2.1.4.1.5 0l.7-.7c.2-.2.4-.2.6-.1l1.9.8c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.4-1.4.6-2.2.4a8 8 0 0 1-6.3-6.3c-.2-.8 0-1.6.2-2.2z"/></svg>
+</a>
+
+<!-- Lightbox -->
+<dialog class="lb" id="lb" aria-labelledby="lb-title">
+  <div class="lb-bar">
+    <p class="lb-title" id="lb-title">Vista previa</p>
+    <div class="lb-actions">
+      <div class="lb-toggle" role="group" aria-label="Tipo de vista">
+        <button type="button" data-view="desktop" aria-pressed="true">Escritorio</button>
+        <button type="button" data-view="mobile" aria-pressed="false">Celular</button>
+      </div>
+      <a class="btn btn-primary lb-live" href="#" target="_blank" rel="noopener">Ver en vivo<span class="sr-only"> (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      <button class="lb-close" type="button" aria-label="Cerrar vista previa (Esc)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="lb-body" tabindex="0" aria-label="Contenido de la vista previa, desplázate para recorrerlo"></div>
+</dialog>
+
+<script>
+(function () {
+  'use strict';
+  var WHATSAPP = '51999999999'; // ← tu número con código de país (51 + 9 dígitos)
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+
+  /* Año */
+  var y = $('#year'); if (y) y.textContent = new Date().getFullYear();
+
+  /* Header y botón flotante */
+  var nav = $('.nav'), wa = $('.wa-float'), contacto = $('#contacto');
+  var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 12); };
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* Menú móvil */
+  var burger = $('.burger'), menu = $('#menu');
+  var setMenu = function (open) {
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    menu.classList.toggle('open', open);
+  };
+  burger.addEventListener('click', function () { setMenu(burger.getAttribute('aria-expanded') !== 'true'); });
+  $$('a', menu).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); }
+  });
+  document.addEventListener('click', function (e) {
+    if (menu.classList.contains('open') && !e.target.closest('nav')) setMenu(false);
+  });
+
+  /* Capturas rotas → iframe (por si ya fallaron antes de cargar este script) */
+  $$('.screen img').forEach(function (img) { if (img.complete && img.naturalWidth === 0) window.faroFallback(img); });
+
+  /* Scroll de las vistas previas: calcula distancia y duración */
+  var measure = function (img) {
+    var box = img.parentElement;
+    if (!box || !img.naturalWidth) return;
+    var d = Math.max(0, img.offsetHeight - box.clientHeight);
+    var hover = Math.min(Math.max(d / 520, 2.5), 14);
+    var loop = Math.min(Math.max(d / 140, 6), 40) * 2 + 4;
+    img.style.setProperty('--dist', (-d) + 'px');
+    img.style.setProperty('--dur', hover.toFixed(2) + 's');
+    img.style.setProperty('--loop', loop.toFixed(2) + 's');
+  };
+  var shots = $$('img.shot');
+  shots.forEach(function (img) {
+    if (img.complete) measure(img);
+    img.addEventListener('load', function () { measure(img); });
+  });
+  if ('ResizeObserver' in window) {
+    var ro = new ResizeObserver(function (entries) {
+      entries.forEach(function (en) { var i = en.target.querySelector('img.shot'); if (i) measure(i); });
+    });
+    $$('.stage .screen').forEach(function (s) { ro.observe(s); });
+  } else {
+    window.addEventListener('resize', function () { shots.forEach(measure); });
+  }
+
+  /* Contadores */
+  var animateCount = function (el) {
+    var end = parseFloat(el.dataset.count), suf = el.dataset.suffix || '';
+    if (reduce.matches) { el.textContent = end + suf; return; }
+    var t0 = null, dur = 1600;
+    var tick = function (t) {
+      if (!t0) t0 = t;
+      var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(end * e) + suf;
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+
+  /* Observadores: entradas, contadores, bucle táctil, botón flotante */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('is-in');
+        $$('[data-count]', en.target).forEach(animateCount);
+        var bars = $('.bars', en.target); if (bars) bars.classList.add('is-in');
+        io.unobserve(en.target);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    $$('.reveal').forEach(function (el) { io.observe(el); });
+
+    var vio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { en.target.classList.toggle('in-view', en.isIntersecting); });
+    }, { threshold: 0.25 });
+    $$('.stage').forEach(function (s) { vio.observe(s); });
+
+    if (wa) {
+      var hidden = {};
+      var wio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { hidden[en.target.id || 'hero'] = en.isIntersecting; });
+        wa.classList.toggle('hide', !!(hidden.hero || hidden.contacto));
+      }, { threshold: 0.15 });
+      var heroEl = $('.hero'); if (heroEl) wio.observe(heroEl);
+      if (contacto) wio.observe(contacto);
+    }
+  } else {
+    $$('.reveal').forEach(function (el) { el.classList.add('is-in'); });
+    $$('.bars').forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  /* Lightbox */
+  var lb = $('#lb'), lbBody = $('.lb-body', lb), lbTitle = $('#lb-title'), lbLive = $('.lb-live', lb);
+  var lbToggle = $('.lb-toggle', lb), lastFocus = null, current = null;
+
+  var render = function (view) {
+    var d = current.dataset, live = current.classList.contains('is-live');
+    var src = view === 'desktop' ? d.desktop : d.mobile;
+    lbBody.className = 'lb-body ' + view;
+    lbBody.innerHTML = '';
+    if (live || !src) {
+      var f = document.createElement('iframe');
+      f.src = d.url; f.title = 'Sitio en vivo: ' + d.title; f.loading = 'lazy';
+      lbBody.appendChild(f);
+    } else {
+      var ref = current.querySelector('img');
+      var img = document.createElement('img');
+      img.src = src; img.alt = (ref && ref.alt) || d.title;
+      img.width = (ref && ref.getAttribute('width')) || 1280;
+      img.height = (ref && ref.getAttribute('height')) || 2000;
+      if (ref && view !== current.dataset.kind) { img.removeAttribute('width'); img.removeAttribute('height'); }
+      img.loading = 'lazy'; img.decoding = 'async';
+      img.onerror = function () { current.classList.add('is-live'); render(view); };
+      lbBody.appendChild(img);
+    }
+    lbBody.scrollTop = 0;
+    $$('button', lbToggle).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === view)); });
+  };
+
+  var openLb = function (btn) {
+    current = btn; lastFocus = document.activeElement;
+    var d = btn.dataset;
+    lbTitle.textContent = d.title;
+    lbLive.href = d.url;
+    lbToggle.hidden = !(d.desktop && d.mobile);
+    render(d.kind === 'desktop' ? 'desktop' : 'mobile');
+    document.documentElement.classList.add('lb-open');
+    if (typeof lb.showModal === 'function') lb.showModal(); else lb.setAttribute('open', '');
+    $('.lb-close', lb).focus();
+  };
+  var closeLb = function () {
+    if (typeof lb.close === 'function') lb.close(); else { lb.removeAttribute('open'); onClose(); }
+  };
+  var onClose = function () {
+    document.documentElement.classList.remove('lb-open');
+    lbBody.innerHTML = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  };
+  lb.addEventListener('close', onClose);
+  $('.lb-close', lb).addEventListener('click', closeLb);
+  lbBody.addEventListener('click', function (e) { if (e.target === lbBody) closeLb(); });
+  lb.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.preventDefault(); closeLb(); } });
+  $$('button', lbToggle).forEach(function (b) { b.addEventListener('click', function () { render(b.dataset.view); }); });
+  $$('.screen').forEach(function (btn) { btn.addEventListener('click', function () { openLb(btn); }); });
+
+  /* Formulario → WhatsApp */
+  var form = $('#wa-form');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements, nombre = f.nombre.value.trim();
+    if (!nombre) { f.nombre.focus(); f.nombre.setAttribute('aria-invalid', 'true'); return; }
+    f.nombre.removeAttribute('aria-invalid');
+    var txt = 'Hola Diego 👋 Soy ' + nombre + '. Tengo un negocio de tipo: ' + f.rubro.value + '.';
+    if (f.mensaje.value.trim()) txt += '\n\n' + f.mensaje.value.trim();
+    window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(txt), '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
